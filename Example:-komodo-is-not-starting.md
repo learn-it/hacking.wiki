@@ -1,4 +1,4 @@
-When we run komodo, we see:
+When we run `komodo`, we see:
 
 ```basic
 midenok:~$ komodo
