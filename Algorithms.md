@@ -18,5 +18,5 @@
 
 ## Tree train
 
-*[Random Sequence Generator](https://www.random.org/sequences/)
-*[Graph editor](https://csacademy.com/app/graph_editor/)
+* [Random Sequence Generator](https://www.random.org/sequences/)
+* [Graph editor](https://csacademy.com/app/graph_editor/)
