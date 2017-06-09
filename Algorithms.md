@@ -15,3 +15,7 @@
     * http://en.wikipedia.org/wiki/Heapsort
     * http://en.wikipedia.org/wiki/Quicksort
     * http://en.wikipedia.org/wiki/Radix_sort
+
+## Tree train
+
+[Random Sequence Generator](https://www.random.org/sequences/)
